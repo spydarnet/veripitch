@@ -2,7 +2,7 @@
 
 This folder shows how VeriPitch uses the open C2PA standard to seal football video.
 
-- training-sealed.mp4: a 15-second clip sealed with c2patool. The seal records
+- training-sealed.mp4: a 5-second clip sealed with c2patool. The seal records
   who filmed it, the phone, the date, the place and a match ID.
   Result: valid (screenshot 1).
 - training-trimmed.mp4: the same clip trimmed in an ordinary editor.
